@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-multipart
+anthropic
+PyPDF2
+python-docx
+aiofiles
+pydantic
+pydantic-settings
+httpx
+aiosqlite

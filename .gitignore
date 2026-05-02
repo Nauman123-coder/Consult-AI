@@ -1,0 +1,15 @@
+# Python
+backend/.venv/
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+
+# Node
+frontend/node_modules/
+
+# Local DB (stays local)
+~/.consultant_agent/
+
+# Env files
+.env
+*.env
